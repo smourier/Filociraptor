@@ -116,7 +116,7 @@ None of the above is blocked by anything structural. The gap between this and so
 because the hard parts are already solved by three libraries that between them cover mostly everything Windows can do here:
 
 * [DirectN](https://github.com/smourier/DirectNAot) gives the whole of DirectX, Direct2D, DirectWrite and Win32, ahead of time compiled and without a wrapper in the way.
-* [ShellN](https://github.com/smourier/ShellBat) gives the shell itself, so the namespace, the property system, context menus, drag and drop and file operations are all reachable.
+* [ShellN](https://github.com/smourier/ShellN) gives the shell itself, so the namespace, the property system, context menus, drag and drop and file operations are all reachable.
 * [WicNet](https://github.com/smourier/WicNet) gives every image format Windows can decode.
 
 ## Using it

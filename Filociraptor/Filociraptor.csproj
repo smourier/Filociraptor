@@ -48,11 +48,11 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="DirectNAot" Version="1.8.0" />
-		<PackageReference Include="DirectNAot.Extensions" Version="1.8.0" />
-		<PackageReference Include="ShellN" Version="1.2.0" />
+		<PackageReference Include="DirectNAot" Version="1.8.1" />
+		<PackageReference Include="DirectNAot.Extensions" Version="1.8.1" />
+		<PackageReference Include="ShellN" Version="1.2.1" />
 		<PackageReference Include="WicNetCore" Version="1.9.9" />
-		<PackageReference Include="ShellN.Extensions" Version="1.2.0" />
+		<PackageReference Include="ShellN.Extensions" Version="1.2.1" />
 	</ItemGroup>
 
 	<!-- traces show HRESULT names and the window keeps its "About" system menu, DirectN trims both from an AOT build unless asked.
